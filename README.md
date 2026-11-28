@@ -1,7 +1,7 @@
 Kacper – Junior Developer .Net 🇵🇱
 =
 
-Hi! I’m Kacper, 22, from Poland(Katowice) 👋.
+Hi! I’m Kacper, 23, from Poland(Katowice) 👋.
 I’ve been learning programming since 2023 💻.
 
 Tech stack:
