@@ -48,6 +48,8 @@ Always building, learning, and exploring new tech 🚀.
 
 3.https://github.com/kusz0/face-scanner
 
+4. https://github.com/kusz0/quiz-app
+
 🌐WebSites🌐
 
 1.https://github.com/kusz0/Evimed-website
