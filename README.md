@@ -28,17 +28,19 @@ Always building, learning, and exploring new tech 🚀.
 👾PROJECTS👾
 =
 
+🫪ASP.NET🫪
+
+1.https://github.com/kusz0/Warehouse-Management-System-WPF
+
 🖥️WPF Projects🖥️
 
 1.https://github.com/kusz0/Calculator---WPF
 
-2.https://github.com/kusz0/Warehouse-Management-System-WPF
+2.https://github.com/kusz0/Weather-App-WPF
 
-3.https://github.com/kusz0/Weather-App-WPF
+3.https://github.com/kusz0/Spotify-client---WPF
 
-4.https://github.com/kusz0/Spotify-client---WPF
-
-5.https://github.com/kusz0/List-of-companies-with-ai
+4.https://github.com/kusz0/List-of-companies-with-ai
 
 🦦Frontend🦦
 
